@@ -1,135 +1,176 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DevHub - Student Collaboration Platform</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Work+Sans:wght@400;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./src/styles/main.css" />
-  </head>
-  <body>
-    <div class="background-orb orb-one" aria-hidden="true"></div>
-    <div class="background-orb orb-two" aria-hidden="true"></div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevHub - Student Collaboration Platform</title>
 
-    <header class="site-header" id="top">
-      <nav class="navbar container" aria-label="Primary Navigation">
-        <a class="brand-logo" href="#top">DevHub</a>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Work+Sans:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
 
-        <button
-          class="menu-toggle"
-          id="menu-toggle"
-          aria-controls="nav-links"
-          aria-expanded="false"
-        >
-          Menu
-        </button>
+  <!-- CSS -->
+  <link rel="stylesheet" href="./src/styles/main.css" />
+</head>
 
-        <ul class="nav-links" id="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#tasks">Tasks</a></li>
-          <li><a href="#profile">Profile</a></li>
-        </ul>
+<body>
 
-        <button class="dark-mode-toggle" id="dark-mode-toggle" type="button">
-          Dark Mode
-        </button>
-      </nav>
-    </header>
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <nav class="navbar container">
+      <a class="brand-logo" href="#">DevHub</a>
 
-    <main>
-      <section class="hero-section container" id="home">
-        <p class="hero-tag">Student Collaboration Platform</p>
-        <h1>Build, Ship, and Learn Together</h1>
-        <p class="hero-copy">
-          DevHub helps student teams share projects, track tasks, and practice
-          real open-source collaboration workflows.
-        </p>
-        <div class="hero-actions" id="hero-actions"></div>
-      </section>
+      <button class="menu-toggle" id="menu-toggle">Menu</button>
 
-      <section class="projects-section container" id="projects">
-        <div class="section-heading">
-          <h2>Active Projects</h2>
-          <p>Pick a project card and contribute your first issue.</p>
-        </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#tasks">Tasks</a></li>
+        <li><a href="#profile">Profile</a></li>
+      </ul>
 
-        <div class="project-toolbar">
-          <input
-            class="project-search-input"
-            id="project-search-input"
-            type="search"
-            placeholder="Search projects"
-            aria-label="Search projects"
-          />
-          <select
-            class="project-status-filter"
-            id="project-status-filter"
-            aria-label="Filter by status"
-          >
-            <option value="all">All Status</option>
-            <option value="active">Active</option>
-            <option value="planning">Planning</option>
-            <option value="review">Review</option>
-          </select>
-          <button
-            class="btn btn-secondary"
-            id="open-project-modal"
-            type="button"
-          >
-            + New Project
-          </button>
-        </div>
+      <button class="dark-mode-toggle" id="dark-mode-toggle">
+        Dark Mode
+      </button>
+    </nav>
+  </header>
 
-        <div class="project-grid" id="project-grid"></div>
-      </section>
+  <!-- MAIN -->
+  <main>
 
-      <section class="task-board-section container" id="tasks">
-        <div class="section-heading">
-          <h2>Task Board</h2>
-          <p>Track issue progress from backlog to done.</p>
-        </div>
-        <div class="task-board" id="task-board"></div>
-      </section>
+    <!-- HERO -->
+    <section class="hero-section container" id="home">
+      <p class="hero-tag">Student Collaboration Platform</p>
+      <h1>Build, Ship, and Learn Together</h1>
+      <p class="hero-copy">
+        DevHub helps student teams share projects, track tasks, and practice real open-source workflows.
+      </p>
 
-      <section class="profile-section container" id="profile">
-        <div class="section-heading">
-          <h2>Profile</h2>
-          <p>Show your skills and current contribution goals.</p>
-        </div>
-        <div class="profile-layout">
-          <article class="profile-card" id="profile-card"></article>
-          <form class="profile-form" id="profile-form" novalidate>
-            <label for="display-name">Display Name</label>
-            <input id="display-name" name="displayName" type="text" required />
-
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" required />
-
-            <label for="bio">Bio</label>
-            <textarea id="bio" name="bio" rows="4"></textarea>
-
-            <button class="btn btn-primary" type="submit">Save Profile</button>
-            <p class="form-note" id="form-note"></p>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-content">
-        <p>DevHub - Built for student contributors.</p>
-        <a href="#top">Back to top</a>
+      <div class="hero-actions">
+        <button class="btn btn-primary">Get Started</button>
+        <button class="btn">Explore Projects</button>
       </div>
-    </footer>
+    </section>
 
-    <div id="modal-root"></div>
+    <!-- PROJECTS -->
+    <section class="projects-section container" id="projects">
+      <div class="section-heading">
+        <h2>Active Projects</h2>
+        <p>Pick a project and contribute.</p>
+      </div>
 
-    <script type="module" src="./src/scripts/app.js"></script>
-  </body>
+      <div class="project-toolbar">
+        <input type="search" placeholder="Search projects" />
+        <select>
+          <option>All</option>
+          <option>Active</option>
+          <option>Planning</option>
+        </select>
+        <button class="btn">+ New Project</button>
+      </div>
+
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>Portfolio Builder</h3>
+          <p>Create personal dev portfolios.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Task Tracker</h3>
+          <p>Kanban-style productivity app.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK BOARD -->
+    <section class="task-board-section container" id="tasks">
+      <div class="section-heading">
+        <h2>Task Board</h2>
+      </div>
+
+      <div class="task-board">
+        <div class="board-column">
+          <h3>To Do</h3>
+          <ul class="task-list">
+            <li class="task-item">Setup project</li>
+          </ul>
+        </div>
+
+        <div class="board-column">
+          <h3>In Progress</h3>
+          <ul class="task-list">
+            <li class="task-item">Build UI</li>
+          </ul>
+        </div>
+
+        <div class="board-column">
+          <h3>Done</h3>
+          <ul class="task-list">
+            <li class="task-item">Plan features</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFILE -->
+    <section class="profile-section container" id="profile">
+      <div class="section-heading">
+        <h2>Profile</h2>
+      </div>
+
+      <div class="profile-layout">
+        <div class="profile-card"> <!-- Connect JSON File here for demo -->
+          <h3>Your Profile</h3>
+          <p>Name: Student Dev</p>
+          <p>Email: dev@example.com</p>
+        </div>
+
+        <form class="profile-form">
+          <label>Name</label>
+          <input type="text" required />
+
+          <label>Email</label>
+          <input type="email" required />
+
+          <label>Bio</label>
+          <textarea rows="3"></textarea>
+
+          <button class="btn btn-primary">Save</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>DevHub © 2026</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    // MENU TOGGLE
+    const toggle = document.getElementById("menu-toggle");
+    const nav = document.getElementById("nav-links");
+
+    toggle.addEventListener("click", () => {
+      nav.classList.toggle("open");
+    });
+
+    // DARK MODE
+    const darkBtn = document.getElementById("dark-mode-toggle");
+
+    darkBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+    });
+  </script>
+
+</body>
 </html>
