@@ -1,0 +1,22 @@
+{
+  "name": "udaanpractice",
+  "version": "1.0.0",
+  "description": "DevHub is a beginner-friendly frontend project designed to simulate a real team workflow. Students can explore projects, view a task board, and manage profile details while practicing GitHub collaboration through issues and pull requests.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "start index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UdaanGGV/udaanpractice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/UdaanGGV/udaanpractice/issues"
+  },
+  "homepage": "https://github.com/UdaanGGV/udaanpractice#readme"
+}
