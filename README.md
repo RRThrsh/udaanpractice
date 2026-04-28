@@ -17,6 +17,15 @@ DevHub is a beginner-friendly frontend project designed to simulate a real team 
 
 No build tools are required. Open `index.html` directly in a browser.
 
+## Install
+
+```bash
+
+git clone https://github.com/UdaanGGV/udaanpractice.git
+cd udaanpractice
+
+```
+
 ## Project Structure
 
 ```
